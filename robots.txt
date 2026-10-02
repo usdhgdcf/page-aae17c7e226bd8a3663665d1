@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-772a01aedc.leiiwkw.cn/sitemap.xml
